@@ -288,6 +288,8 @@
    color: var(--clr-dark-2);
    max-width: 17rem;
    margin: 0 auto;
+   font-family: "Merriweather", serif;
+   color: black;
 }
 .feature:hover{
    background-color:whitesmoke;
@@ -314,6 +316,7 @@
 .about-img,
 .about-info{
    padding:2rem 0;
+   
 }
 .about-picture-container{
    background-color: #f04660;
@@ -466,7 +469,7 @@
 }
 @media screen and (min-width:768px) {
    .service-card {
-      width: 45%;
+      width: 50%;
       float:left;
       margin-right: 5%;
    }
